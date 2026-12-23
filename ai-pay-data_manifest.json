@@ -1,0 +1,17 @@
+[
+  {
+    "file": "language_exposure.xlsx",
+    "source": "https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Language%20Modeling%20AIOE%20and%20AIIE.xlsx",
+    "sha256": "ccdd1fb916dfa404914367eafde7c00b7148ea86f18fe616240bc85cf6131c8b"
+  },
+  {
+    "file": "occ_salary_data_2021.dta",
+    "source": "https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Generative%20AI/occ_salary_data_2021.dta",
+    "sha256": "663a3ad5b5edaf7c4a9b9be358bb9c8a344c4fffa601376b22874457a642a579"
+  },
+  {
+    "file": "occ_required_education.dta",
+    "source": "https://raw.githubusercontent.com/AIOE-Data/AIOE/main/Generative%20AI/occ_required_education.dta",
+    "sha256": "19ea1f54903c10414720f3857bf2a26e13cc6c497912b92603674185bd7228d3"
+  }
+]
