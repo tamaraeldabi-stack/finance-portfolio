@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "evaluated_origins": 37,
+  "factor_models": 29,
+  "benchmarks": 2,
+  "forecasts_reproduced": 1147,
+  "max_forecast_difference_points": 1.8189894035458565e-12,
+  "raw_source_hashes_verified": 17,
+  "immature_labels_used": 0,
+  "earlier_reserved_year_candidate_forecasts_generated": 0,
+  "network_calls": 0,
+  "python": "3.12.14",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0"
+}

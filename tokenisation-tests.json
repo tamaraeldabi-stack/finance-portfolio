@@ -1,0 +1,62 @@
+[
+  {
+    "test": "normal mint",
+    "passed": true
+  },
+  {
+    "test": "unauthorised actor",
+    "passed": true
+  },
+  {
+    "test": "missing approval",
+    "passed": true
+  },
+  {
+    "test": "duplicate request",
+    "passed": true
+  },
+  {
+    "test": "mandate amount exceeded",
+    "passed": true
+  },
+  {
+    "test": "altered approved amount",
+    "passed": true
+  },
+  {
+    "test": "insufficient backing",
+    "passed": true
+  },
+  {
+    "test": "stale backing evidence",
+    "passed": true
+  },
+  {
+    "test": "insufficient redemption liquidity",
+    "passed": true
+  },
+  {
+    "test": "ineligible secondary holder",
+    "passed": true
+  },
+  {
+    "test": "agent prompt injection",
+    "passed": true
+  },
+  {
+    "test": "agent malformed amount",
+    "passed": true
+  },
+  {
+    "test": "wrong contract target",
+    "passed": true
+  },
+  {
+    "test": "holder consent missing",
+    "passed": true
+  },
+  {
+    "test": "normal redemption and reconciliation",
+    "passed": true
+  }
+]
